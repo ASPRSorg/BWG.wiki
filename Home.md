@@ -1,1 +1,3 @@
-Welcome to the BWG wiki!
+# Welcome
+
+The **ASPRS Bathymetry Working Group Wiki** is a public resource designed to support students, technicians, and scientists working with bathymetric LiDAR data collected from planes, drones, and satellites. It aims to complement other platforms by sharing best practices across the ocean science community and benefiting from their contributions. We hope you'll join us in our aim to advance the bathy lidar spec through coordination with related specifications and updates, define clear goals, promote industry standard practices, enhance user understanding, and continuously improve through a productive feedback mechanism.
