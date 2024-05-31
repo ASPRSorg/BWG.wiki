@@ -54,9 +54,9 @@ For specific inquiries, contact the Admins at:
 Please list your name, affiliation and any specialty topics that serve as a particular field of expertise. Please also note if you are a moderator of a particular page/article/topic.
 
 [NOTE: in development; may be reformatted to a table, etc.]
-* Vicki Ferrini, Lamont-Doherty Earth Observatory/Columbia University, Multibeam Advisory Committee
-* Paul Johnson, UNH CCOM-JHC, Multibeam Advisory Committee
-* Erin Heffron, Ocean Mapping Services
-* Thomas Morrow, NOAA Office of Ocean Exploration and Research
-* Lindsay Gee
-* Kate von Krusenstiern, OceanX
+* 
+* 
+* 
+* 
+* 
+* 
