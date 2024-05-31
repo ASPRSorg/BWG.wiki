@@ -43,12 +43,12 @@ Helpful resources from GitHub and others:
 
 # Users
 ## Admins
-Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) to provide feedback or become a contributor.
+Please contact us at [xxxx@xxxx.xxx.xxx](mailto:xxxx@xxxx.xxx.xxx) to provide feedback or become a contributor.
 
 For specific inquiries, contact the Admins at:
-* [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee
-* [Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research
-* [Colleen Peters](mailto:colleen.peters@km.kongsberg.com), Kongsberg Maritime 
+* 
+* 
+* 
 
 ## Contributors
 Please list your name, affiliation and any specialty topics that serve as a particular field of expertise. Please also note if you are a moderator of a particular page/article/topic.
