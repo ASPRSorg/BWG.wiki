@@ -1,5 +1,5 @@
 ![Banner Image](images/Spacedust.png)
-# Welcome
+# Mission
 
-The **ASPRS BWG Wiki** is a community led effort to support bathy lidar and complementary technologies by sharing resources, best practices, and educational content for and by the professionals, scientists and data users. Borrowing NOAA's use of ' A Rising Tide Floats all Ships' in the acoustic world to advance that community, please help improve the understanding, profession, and data for the benefit of us all.
+The **ASPRS BWG Wiki** is commited to advancing the feild of bathymetric lidar technologies through a collabroative and community-driven approach. Our mission is to disseminate valuable resources, establish best practices, and provide educational content curated by experts, scientists, and data users. Embracing NOAA’s philosophy of “A Rising Tide Floats All Ships,” we aim to enhance understanding, elevate professional standards, and improve data quality for the collective benefit of our community.
 
