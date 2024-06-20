@@ -1,5 +1,62 @@
 ![Banner Image](images/Spacedust.png)
-# Mission
 
-The **ASPRS BWG Wiki** is commited to advancing the field of bathymetric lidar and related technologies through a collabroative and community-driven approach. Our mission is to disseminate valuable resources, establish best practices, and provide educational content curated by experts, scientists, and data users. Embracing NOAA’s philosophy of “A Rising Tide Floats All Ships,” we aim to enhance understanding, elevate professional standards, and improve data quality for the collective benefit of our community.
+# Welcome
 
+The **ASPRS BWG Wiki** is committed to advancing the field of bathymetric lidar and related technologies through a collaborative and community-driven approach. Our mission is to disseminate valuable resources, establish best practices, and provide educational content curated by experts, scientists, and data users. Embracing NOAA’s philosophy of “A Rising Tide Floats All Ships,” we aim to enhance understanding, elevate professional standards, and improve data quality for the collective benefit of our community.
+
+This comprehensive resource supports bathymetric lidar and complementary technologies, benefiting students, technicians, and scientists globally. It aims to augment other platforms by sharing best practices across the ocean science community.
+
+To ensure the accuracy and utility of content, contributors must first be verified by the [Admins](#admins) before adding content. We encourage community members with relevant experience and expertise to become [Contributors](#contributors). The [Admins](#admins) will also monitor new content for accuracy.
+
+# Contribution Guidelines
+
+We invite all interested parties to join this collaborative effort. Your support in identifying and prioritizing needs is essential. Please join the [ASPRS Bathy Work Group](hyperlink home) and participate in the [community discussion](hyperlink discussion for wiki ideas) to stay informed about the latest ideas and information regarding our wishlist management meetings.
+
+For suggestions or contributions, please contact the BWG Wiki Managers (Nick, Xan, and Danial). Numerous existing resources, websites, and papers are distributed across the web. Rather than recreating this content, this wiki aims to facilitate easier access to, and utilization of, these valuable resources with appropriate permissions. The community also requires assistance in translating complex concepts into simple, jargon-free language to help newcomers and peripheral supporters of bathymetric lidar gain a clearer understanding and improve internal communication.
+
+All information will be reviewed by the BWG Wiki admin and the ASPRS Lidar Committee before being opened to the community for comments, concerns, and corrections in our discussion threads. Publishing to the Wiki will follow acceptance by a majority vote of the community during a working group call. Corrections and objections are always welcome!
+
+For ideas on the potential and management of this resource, please refer to the [MAC wiki](link to MAC wiki). We appreciate the MAC and their contributors for setting a valuable example.
+
+# Wish List
+
+The following topics are high priority for development; some may have placeholders or suggestions for content. Sections can start small and expand over time. Please reach out if you'd like to contribute!
+
+1. Exemplary data examples!
+    1. Each page should highlight exciting data examples/new and unexpected uses for mapping systems
+2. Recommendations on how to improve the wiki workflow
+    1. What are the roadblocks to accessing/requesting/contributing helpful information?
+3. GitHub experts - reach out with recommendations on how to better utilize this space!
+
+# Support
+
+Helpful resources from GitHub and others:
+1. [Writing on GitHub](https://docs.github.com/en/github/writing-on-github)
+2. [Using wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
+3. [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+4. Using [GitHub Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart) for [troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting)
+5. [Resizing images](https://gist.github.com/MichaelPolla/a65ac84286ab523603e64549f9850223) in articles
+6. Add other resources you find useful!
+
+# Users
+
+## Admins
+
+Please contact us at [xxxx@xxxx.xxx.xxx](mailto:xxxx@xxxx.xxx.xxx) to provide feedback or become a contributor.
+
+For specific inquiries, contact the Admins at:
+* Nick
+* Xan
+* Danial
+
+## Contributors
+
+Please list your name, affiliation, and any specialty topics that serve as your particular field of expertise. Please also note if you are a moderator of a particular page/article/topic.
+
+[NOTE: in development; may be reformatted to a table, etc.]
+* Contributor 1
+* Contributor 2
+* Contributor 3
+* Contributor 4
+* Contributor 5
+* Contributor 6
