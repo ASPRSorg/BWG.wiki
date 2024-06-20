@@ -4,7 +4,7 @@
 
 The **ASPRS BWG Wiki** is committed to advancing the field of bathymetric lidar and related technologies through a collaborative and community-driven approach. Our mission is to disseminate valuable resources, establish best practices, and provide educational content curated by experts, scientists, and data users. Embracing NOAA’s philosophy of “A Rising Tide Floats All Ships,” we aim to enhance understanding, elevate professional standards, and improve data quality for the collective benefit of our community.
 
-This comprehensive resource supports bathymetric lidar and complementary technologies, benefiting students, technicians, and scientists globally. It aims to augment other platforms by sharing best practices across the ocean science community.
+This wiki is designed to be a comprehensive resource, benefiting students, technicians, scientists, and professionals globally. By sharing best practices, it supports the broader geospatial and environmental science communities.
 
 To ensure the accuracy and utility of content, contributors must first be verified by the [Admins](#admins) before adding content. We encourage community members with relevant experience and expertise to become [Contributors](#contributors). The [Admins](#admins) will also monitor new content for accuracy.
 
