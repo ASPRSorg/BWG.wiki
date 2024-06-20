@@ -1,4 +1,4 @@
-![Banner Image](images/Spacedust.png)
+![Banner Image](images/Spacedust_banner.png)
 
 # Welcome
 
