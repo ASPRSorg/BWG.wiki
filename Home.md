@@ -45,8 +45,8 @@ Helpful resources from GitHub and others:
 Please contact us at [xxxx@xxxx.xxx.xxx](mailto:xxxx@xxxx.xxx.xxx) to provide feedback or become a contributor.
 
 For specific inquiries, contact the Admins at:
-* Nick
-* Xan
+* Nicholas Johnson
+* Xan Fredericks
 * Danial
 
 ## Contributors
