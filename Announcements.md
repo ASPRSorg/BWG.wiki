@@ -1,5 +1,3 @@
-# Announcements
-
 ## BWG Wiki Wishlist
 
 **Posted on June 1, 2024**
