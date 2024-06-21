@@ -52,9 +52,9 @@ Helpful resources from GitHub and others:
 Please contact us at [xxxx@xxxx.xxx.xxx](mailto:xxxx@xxxx.xxx.xxx) to provide feedback or become a contributor.
 
 For specific inquiries, contact the Admins at:
-* Nicholas Johnson
-* Xan Fredericks
-* [Danial Mariampillai](mailto:danial.mariampillai@gmail.com)
+* [Nicholas Johnson](mailto:xxxx@xxxx.xxx.xxx)
+* [Xan Fredericks](mailto:xxxx@xxxx.xxx.xxx)
+* [Danial Mariampillai](mailto:xxxx@xxxx.xxx.xxx)
 
 ## Contributors
 
