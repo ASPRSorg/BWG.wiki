@@ -50,7 +50,7 @@ Please contact us at [xxxx@xxxx.xxx.xxx](mailto:xxxx@xxxx.xxx.xxx) to provide fe
 For specific inquiries, contact the Admins at:
 * Nicholas Johnson
 * Xan Fredericks
-* Danial Mariampillai
+* [Danial Mariampillai](mailto:danial.mariampillai@gmail.com)
 
 ## Contributors
 
