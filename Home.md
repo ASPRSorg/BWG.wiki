@@ -24,7 +24,7 @@ For ideas on the potential and management of this resource, please refer to the 
 
 # Wish List
 
-The following topics are high priority for development; some may have placeholders or suggestions for content. Sections can start small and expand over time. Please reach out if you'd like to contribute!
+The following topics are high priority for development :rocket: ; some may have placeholders or suggestions for content :memo:. Sections can start small and expand over time :seedling:. Please reach out if you'd like to contribute! :handshake:
 
 1. [Demystifying Total Propagated Uncertainty (TPU)](https://github.com/ASPRSorg/BWG/wiki/Total-Propagated-Uncertainty-(TPU))
 2. [Creation of a categorized sensor table, including sensors in commercial use, research only, and in development, with descriptions and specifications.](https://github.com/ASPRSorg/BWG/wiki/Bathymetric-Lidar-Sensors-Overview)
