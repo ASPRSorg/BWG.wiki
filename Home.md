@@ -8,6 +8,12 @@ This wiki is designed to be a comprehensive resource, benefiting students, techn
 
 To ensure the accuracy and utility of content, contributors must first be verified by the [Admins](#admins) before adding content. We encourage community members with relevant experience and expertise to become [Contributors](#contributors). The [Admins](#admins) will also monitor new content for accuracy.
 
+# Announments
+
+## Announcements
+
+Check out the latest [announcements](Announcements.md) for important updates and news.
+
 # Contribution Guidelines
 
 We invite all interested parties to join this collaborative effort. Your support in identifying and prioritizing needs is essential. Please join the [ASPRS Bathy Work Group](https://community.asprs.org/wg-bathymetry/home) and participate in the [community discussion](https://community.asprs.org/wg-bathymetry/do-not-delete/communities/community-home/digestviewer?communitykey=7cbc1075-a5c5-4b02-9b3a-0185acea9696&tab=digestviewer) to stay informed about the latest ideas and information regarding our wishlist management meetings.
