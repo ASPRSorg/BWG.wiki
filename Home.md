@@ -23,7 +23,7 @@ For ideas on the potential and management of this resource, please refer to the 
 The following topics are high priority for development; some may have placeholders or suggestions for content. Sections can start small and expand over time. Please reach out if you'd like to contribute!
 
 1. [Demystifying Total Propagated Uncertainty (TPU)](https://github.com/ASPRSorg/BWG/wiki/Total-Propagated-Uncertainty-(TPU))
-2. Creation of a categorized sensor table, including sensors in commercial use, research only, and in development, with descriptions and specifications.
+2. [Creation of a categorized sensor table, including sensors in commercial use, research only, and in development, with descriptions and specifications.](https://github.com/ASPRSorg/BWG/wiki/Bathymetric-Lidar-Sensors-Overview)
 3. Exemplary data examples!
     1. Each page should highlight exciting data examples/new and unexpected uses for mapping systems
 4. Recommendations on how to improve the wiki workflow
