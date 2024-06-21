@@ -14,7 +14,7 @@ Check out the latest [**Announcements**](https://github.com/ASPRSorg/BWG/wiki/An
 
 # Contribution Guidelines
 
-We invite all interested parties to join this collaborative effort. Your support in identifying and prioritizing needs is essential. Please join the [ASPRS Bathymetry Work Group](https://community.asprs.org/wg-bathymetry/home) and participate in the [community discussion](https://community.asprs.org/wg-bathymetry/do-not-delete/communities/community-home/digestviewer?communitykey=7cbc1075-a5c5-4b02-9b3a-0185acea9696&tab=digestviewer) to stay informed about the latest ideas and information regarding our wishlist management meetings.
+We invite all interested parties to join this collaborative effort. Your support in identifying and prioritizing needs is essential. Please join the [ASPRS Bathymetry Working Group](https://community.asprs.org/wg-bathymetry/home) and participate in the [community discussion](https://community.asprs.org/wg-bathymetry/do-not-delete/communities/community-home/digestviewer?communitykey=7cbc1075-a5c5-4b02-9b3a-0185acea9696&tab=digestviewer) to stay informed about the latest ideas and information regarding our wishlist management meetings.
 
 For suggestions or contributions, please contact the BWG Wiki Managers [Nick, Xan and Danial](#admins). Numerous existing resources, websites, and papers are distributed across the web. Rather than recreating this content, this wiki aims to facilitate easier access to, and utilization of, these valuable resources with appropriate permissions. The community also requires assistance in translating complex concepts into simple, jargon-free language to help newcomers and peripheral supporters of bathymetric lidar gain a clearer understanding and improve internal communication.
 
