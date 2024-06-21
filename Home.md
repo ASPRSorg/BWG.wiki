@@ -10,8 +10,6 @@ To ensure the accuracy and utility of content, contributors must first be verifi
 
 # Announments
 
-## Announcements
-
 Check out the latest [announcements](Announcements.md) for important updates and news.
 
 # Contribution Guidelines
