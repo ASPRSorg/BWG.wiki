@@ -10,7 +10,7 @@ To ensure the accuracy and utility of content, contributors must first be verifi
 
 # Announments
 
-Check out the latest [:loudspeaker: **Announcements**](https://github.com/ASPRSorg/BWG/wiki/Announcements) for important updates and news.
+Check out the latest :loudspeaker: [**Announcements**](https://github.com/ASPRSorg/BWG/wiki/Announcements) :loudspeaker: for important updates and news.
 
 # Contribution Guidelines
 
