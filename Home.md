@@ -22,7 +22,7 @@ For ideas on the potential and management of this resource, please refer to the 
 
 The following topics are high priority for development; some may have placeholders or suggestions for content. Sections can start small and expand over time. Please reach out if you'd like to contribute!
 
-1. Demystifying Total Propagated Uncertainty (TPU)
+1. [Demystifying Total Propagated Uncertainty (TPU)](Total_Propagated-Uncertainty-(TPU).md)
 2. Creation of a categorized sensor table, including sensors in commercial use, research only, and in development, with descriptions and specifications.
 3. Exemplary data examples!
     1. Each page should highlight exciting data examples/new and unexpected uses for mapping systems
