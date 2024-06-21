@@ -16,7 +16,7 @@ For suggestions or contributions, please contact the BWG Wiki Managers [Nick and
 
 All information will be reviewed by the BWG Wiki admin and the ASPRS Lidar Committee before being opened to the community for comments, concerns, and corrections in our discussion threads. Publishing to the Wiki will follow acceptance by a majority vote of the community during a working group call. Corrections and objections are always welcome!
 
-For ideas on the potential and management of this resource, please refer to the [MAC wiki](link to MAC wiki). We appreciate the MAC and their contributors for setting a valuable example.
+For ideas on the potential and management of this resource, please refer to the [Multibeam Advisory Committee (MAC) hosted wiki](https://github.com/oceanmapping/community/wiki). We appreciate the Ocean Mapping Community and their contributors for setting a valuable example.
 
 # Wish List
 
