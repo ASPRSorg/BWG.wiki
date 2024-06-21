@@ -1,0 +1,1 @@
+Total Propagated Uncertainty (TPU) is a crucial concept in bathymetric lidar and related geospatial technologies. It represents the combined uncertainty from various sources that contribute to the final positional and depth accuracy of the bathymetric data. Understanding TPU helps ensure high data quality and reliability, which are essential for precise mapping and analysis.
