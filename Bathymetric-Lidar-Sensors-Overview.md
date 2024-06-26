@@ -14,7 +14,7 @@
 **Category**: Commercial Use  
 **Description**: High-resolution lidar sensor used for various commercial applications such as coastal surveys, underwater mapping, and environmental monitoring.  
 
-**Specifications**:  
+**Specifications** (to be discussed):  
 - **Laser Wavelength**:  
 - **Scan Pattern**:  
 - **Laser Energy Per Pulse**:  
