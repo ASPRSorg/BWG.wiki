@@ -4,11 +4,11 @@
 
 ## Categories of Sensors
 
-| Sensor Name  | Category        | Description                                  | Status        | Verified by Manufacturer | Verification Date (YYYY-MM-DD) |
-|--------------|-----------------|----------------------------------------------|---------------|--------------------------|--------------------------------|
-| [Sensor A](#sensor-a) | Commercial Use  | High-resolution lidar sensor used for ...    | Available     | [ ]                      | [ ]                            |
-| [Sensor B](#sensor-b) | Research Only   | Experimental sensor for academic studies     | Limited Use   | [ ]                      | [ ]                            |
-| [Sensor C](#sensor-c) | In Development  | Prototype sensor with new capabilities       | Testing Phase | [ ]                      | [ ]                            |
+| Sensor Name  | Category        | Description                                  | Status        |
+|--------------|-----------------|----------------------------------------------|---------------|
+| [Sensor A](#sensor-a) | Commercial Use  | High-resolution lidar sensor used for ...    | Available     |
+| [Sensor B](#sensor-b) | Research Only   | Experimental sensor for academic studies     | Limited Use   |
+| [Sensor C](#sensor-c) | In Development  | Prototype sensor with new capabilities       | Testing Phase |
 
 ## Sensor Details
 
