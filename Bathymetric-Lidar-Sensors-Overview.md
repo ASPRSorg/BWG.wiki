@@ -1,12 +1,14 @@
 # Bathymetric Lidar Sensors
 
+**Disclaimer: This page is under construction and the information provided has not yet been verified. Please use with caution and consult additional sources for confirmation.**
+
 ## Categories of Sensors
 
-| Sensor Name  | Category        | Description                                  | Status        |
-|--------------|-----------------|----------------------------------------------|---------------|
-| [Sensor A](#sensor-a) | Commercial Use  | High-resolution lidar sensor used for ...    | Available     |
-| [Sensor B](#sensor-b) | Research Only   | Experimental sensor for academic studies     | Limited Use   |
-| [Sensor C](#sensor-c) | In Development  | Prototype sensor with new capabilities       | Testing Phase |
+| Sensor Name  | Category        | Description                                  | Status        | Verified by Manufacturer | Verification Date (YYYY-MM-DD) |
+|--------------|-----------------|----------------------------------------------|---------------|--------------------------|--------------------------------|
+| [Sensor A](#sensor-a) | Commercial Use  | High-resolution lidar sensor used for ...    | Available     | [ ]                      | [ ]                            |
+| [Sensor B](#sensor-b) | Research Only   | Experimental sensor for academic studies     | Limited Use   | [ ]                      | [ ]                            |
+| [Sensor C](#sensor-c) | In Development  | Prototype sensor with new capabilities       | Testing Phase | [ ]                      | [ ]                            |
 
 ## Sensor Details
 
@@ -14,7 +16,7 @@
 **Category**: Commercial Use  
 **Description**: High-resolution lidar sensor used for various commercial applications such as coastal surveys, underwater mapping, and environmental monitoring.  
 
-**Specifications** (to be discussed):  
+**Specifications**:  
 - **Laser Wavelength**:  
 - **Scan Pattern**:  
 - **Laser Energy Per Pulse**:  
@@ -32,7 +34,9 @@
 - **Field of View (FOV)**:  
 - **Scan Mechanism**:  
 - **Depth Performance**:  
-**Status**: Available
+**Status**: Available  
+**Verified by Manufacturer**: [ ]  
+**Verification Date (YYYY-MM-DD)**: [ ]
 
 ### Sensor B
 **Category**: Research Only  
@@ -56,7 +60,9 @@
 - **Field of View (FOV)**:  
 - **Scan Mechanism**:  
 - **Depth Performance**:  
-**Status**: Limited Use
+**Status**: Limited Use  
+**Verified by Manufacturer**: [ ]  
+**Verification Date (YYYY-MM-DD)**: [ ]
 
 ### Sensor C
 **Category**: In Development  
@@ -80,4 +86,6 @@
 - **Field of View (FOV)**:  
 - **Scan Mechanism**:  
 - **Depth Performance**:  
-**Status**: Testing Phase
+**Status**: Testing Phase  
+**Verified by Manufacturer**: [ ]  
+**Verification Date (YYYY-MM-DD)**: [ ]
