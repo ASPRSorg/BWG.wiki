@@ -37,7 +37,6 @@ The following topics are high priority for development :rocket: ; some may have 
 6. Recommendations on how to improve the wiki workflow
     1. What are the roadblocks to accessing/requesting/contributing helpful information?
 7. GitHub experts - reach out with recommendations on how to better utilize this space!
-8. List of white papers and research papers related to different aspects of bathymetric lidar and associated technologies
 
 # Support
 
