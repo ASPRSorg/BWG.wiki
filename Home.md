@@ -28,14 +28,16 @@ The following topics are high priority for development :rocket: ; some may have 
 
 1. [Demystifying Total Propagated Uncertainty (TPU)](https://github.com/ASPRSorg/BWG/wiki/Total-Propagated-Uncertainty-(TPU))
 2. [Creation of a categorized sensor table, including sensors in commercial use, research only, and in development, with descriptions and specifications.](https://github.com/ASPRSorg/BWG/wiki/Bathymetric-Lidar-Sensors-Overview)
-3. Exemplary data examples!
+3. [Glossary of Terms](https://github.com/ASPRSorg/BWG/wiki/Glossary-of-Terms)
+    - A comprehensive list of terms and definitions related to bathymetric lidar and associated technologies to help users understand key concepts and terminology.
+4. [Resource Library](https://github.com/ASPRSorg/BWG/wiki/Resource-Library)
+    - A collection of valuable resources, including white papers, projects, theses, reports, and books, with links to sources and information about access permissions (e.g., open access, paid subscription).
+5. Exemplary data examples!
     1. Each page should highlight exciting data examples/new and unexpected uses for mapping systems
-4. Recommendations on how to improve the wiki workflow
+6. Recommendations on how to improve the wiki workflow
     1. What are the roadblocks to accessing/requesting/contributing helpful information?
-5. GitHub experts - reach out with recommendations on how to better utilize this space!
-6. List of white papers and research papers related to different aspects of bathymetric lidar and associated technologies
-7. [Glossary of Terms](https://github.com/ASPRSorg/BWG/wiki/Glossary-of-Terms)
-8. [Resource Library](https://github.com/ASPRSorg/BWG/wiki/Resource-Library)
+7. GitHub experts - reach out with recommendations on how to better utilize this space!
+8. List of white papers and research papers related to different aspects of bathymetric lidar and associated technologies
 
 # Support
 
