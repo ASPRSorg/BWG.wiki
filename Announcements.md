@@ -1,3 +1,23 @@
+## Total Propagated Uncertainty...What's This All About?
+
+**Posted on July 2, 2024**
+
+Join the Bathy Working Webinar featuring Dr. Chris Parrish as he presents about TPU and stick around for some interactive polls to share your thoughts!
+
+**When**: Jul 12, 2024 from 03:00 PM to 04:30 PM (ET)  
+**Associated with**: WG - Lidar - Bathymetry - Public
+
+**Join Zoom Meeting**:  
+[https://us02web.zoom.us/j/87223088352?pwd=L0W2xIq88uOa6SBGy00ba20gdU2mV8.1](https://us02web.zoom.us/j/87223088352?pwd=L0W2xIq88uOa6SBGy00ba20gdU2mV8.1)  
+**Meeting ID**: 872 2308 8352  
+**Passcode**: 745581
+
+**Location**:  
+**Dial-in Instructions**: Find your local number: [https://us02web.zoom.us/u/kcAoPiMSL2](https://us02web.zoom.us/u/kcAoPiMSL2) | Meeting ID: 872 2308 8352  
+**Online Instructions**: Url: [http://us02web.zoom.us/j/87223088352?pwd=L0W2xIq88uOa6SBGy00ba20gdU2mV8.1](http://us02web.zoom.us/j/87223088352?pwd=L0W2xIq88uOa6SBGy00ba20gdU2mV8.1) | Login: Meeting ID: 872 2308 8352 | Passcode: 745581
+
+---
+
 ## BWG Wiki Wishlist
 
 **Posted on June 1, 2024**
