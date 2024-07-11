@@ -1,5 +1,3 @@
-# Glossary of Terms
-
 **Disclaimer**: This page is under construction and the information provided has not yet been verified. Please use with caution and consult additional sources for confirmation.
 
 This page provides definitions and explanations for terms commonly used in the context of bathymetric lidar and related technologies.
