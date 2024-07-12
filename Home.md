@@ -1,5 +1,7 @@
 ![Banner Image](images/Spacedust_banner.png)
 
+Disclaimer: This page is under construction and the information provided has not yet been verified. Please use with caution and consult additional sources for confirmation.
+
 # Welcome
 
 The **ASPRS Bathymetry Working Group (BWG) Wiki** is committed to advancing the field of bathymetric lidar and related technologies through a collaborative and community-driven approach :handshake:. Our mission is to disseminate valuable resources :books:, establish best practices :1st_place_medal:, and provide educational content curated by experts, scientists, and data users. Embracing NOAA’s philosophy of “A Rising Tide Floats All Ships,” we aim to enhance understanding, elevate professional standards, and improve data quality for the collective benefit of our community.
