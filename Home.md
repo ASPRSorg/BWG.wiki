@@ -1,6 +1,6 @@
 ![Banner Image](images/Spacedust_banner.png)
 
-Disclaimer: This page is under construction and the information provided has not yet been verified. Please use with caution and consult additional sources for confirmation.
+**Disclaimer: This page is under construction and the information provided has not yet been verified. Please use with caution and consult additional sources for confirmation.**
 
 # Welcome
 
