@@ -8,7 +8,7 @@ This wiki is designed to be a comprehensive resource, benefiting students, techn
 
 To ensure the accuracy and utility of content, contributors must first be verified by the [Admins](#admins) before adding content. We encourage community members with relevant experience and expertise to become [Contributors](#contributors). The [Admins](#admins) will also monitor new content for accuracy.
 
-# Announments
+# Announcements
 
 Check out the latest [**Announcements**](https://github.com/ASPRSorg/BWG/wiki/Announcements) :mega: for important updates and news.
 
