@@ -54,9 +54,10 @@ Helpful resources from GitHub and others:
 
 ## Admins
 
-Please contact us at [xxxx@xxxx.xxx.xxx](mailto:xxxx@xxxx.xxx.xxx) to provide feedback or become a contributor.
+For general feedback, questions, and ideas, please contact us through the [ASPRS Bathymetry Working Group](https://community.asprs.org/wg-bathymetry/home).
 
-For specific inquiries, contact the Admins at:
+For specific inquiries, you can contact the Admins directly:
+
 * [Nicholas Johnson](mailto:xxxx@xxxx.xxx.xxx)
 * [Xan Fredericks](mailto:xxxx@xxxx.xxx.xxx)
 * [Danial Mariampillai](mailto:xxxx@xxxx.xxx.xxx)
