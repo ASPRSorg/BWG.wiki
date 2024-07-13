@@ -81,13 +81,13 @@ To add a new resource, please follow the format below:
 |-------------------------|-----------------|------|-------|------------------|---------------------|
 | [Resource Title]        | [Author(s) Name] | [Year] | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
 
-### Valuable Open Software
+### Software
 
 | Software Name           | Description                             | Link  | Access           | Category            |
 |-------------------------|-----------------------------------------|-------|------------------|---------------------|
 | [Software Name]         | [Description]                           | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
 
-### Valuable GitHub Repositories
+### GitHub Repositories
 
 | Repository Name         | Owner(s)        | Description                             | Link  | Access           | Category            |
 |-------------------------|-----------------|-----------------------------------------|-------|------------------|---------------------|
