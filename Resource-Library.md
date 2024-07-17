@@ -43,8 +43,9 @@ This page is dedicated to sharing valuable resources related to bathymetric lida
 
 | Repository Name         | Owner(s)        | Description                             | Link  | Access           | Category            |
 |-------------------------|-----------------|-----------------------------------------|-------|------------------|---------------------|
-| Example Repo            | JohnDoe         | A repository for bathymetric lidar tools| [Link](#) | Open Access      | Lidar Tools         |
-|                         |                 |                                         |       |                  |                     |
+| cBLUE.github.io         | Parrish Lab at OSU, NOAA’s National Geodetic Survey, University of New Hampshire CCOM | A repository for the cBLUE website and related documentation. cBLUE is a software tool for estimating Total Vertical Uncertainty (TVU) and Total Horizontal Uncertainty (THU) in bathymetric lidar surveys. Developed by Oregon State University in collaboration with NOAA and the University of New Hampshire. | [Link](https://github.com/cBLUE-dev-team/cBLUE.github.io) | Open Access      | General Information |
+|                         |                 | License: GNU Lesser General Public License v2.1 or later. Copyright (C) 2019 Oregon State University, University of New Hampshire, NOAA RSD |       |                  |                     |
+
 
 ### Online Web Pages
 
@@ -52,49 +53,3 @@ This page is dedicated to sharing valuable resources related to bathymetric lida
 |-------------------------|-----------------------------------------|-------|------------------|---------------------|
 | Ocean Optics Web Book   | A comprehensive resource for ocean optics and related topics. | [Link](https://www.oceanopticsbook.info/) | Open Access      | General Information |
 |                         |                                         |       |                  |                     |
-
-## Adding New Resources
-
-To add a new resource, please follow the format below:
-
-### White Papers
-
-| Title                   | Author(s)       | Year | Link  | Access           | Category            |
-|-------------------------|-----------------|------|-------|------------------|---------------------|
-| [Resource Title]        | [Author(s) Name]| [Year]| [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
-
-### Projects and Theses
-
-| Title                   | Institution     | Year | Link  | Access           | Category            |
-|-------------------------|-----------------|------|-------|------------------|---------------------|
-| [Resource Title]        | [Institution Name] | [Year] | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
-
-### Reports
-
-| Title                   | Organization    | Year | Link  | Access           | Category            |
-|-------------------------|-----------------|------|-------|------------------|---------------------|
-| [Resource Title]        | [Organization Name] | [Year] | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
-
-### Books
-
-| Title                   | Author(s)       | Year | Link  | Access           | Category            |
-|-------------------------|-----------------|------|-------|------------------|---------------------|
-| [Resource Title]        | [Author(s) Name] | [Year] | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
-
-### Software
-
-| Software Name           | Description                             | Link  | Access           | Category            |
-|-------------------------|-----------------------------------------|-------|------------------|---------------------|
-| [Software Name]         | [Description]                           | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
-
-### GitHub Repositories
-
-| Repository Name         | Owner(s)        | Description                             | Link  | Access           | Category            |
-|-------------------------|-----------------|-----------------------------------------|-------|------------------|---------------------|
-| [Repository Name]       | [Owner(s) Name] | [Description]                           | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
-
-### Online Web Pages
-
-| Title                   | Description                             | Link  | Access           | Category            |
-|-------------------------|-----------------------------------------|-------|------------------|---------------------|
-| [Web Page Title]        | [Description]                           | [Link](#) | [Open Access/Paid Subscription] | [Related Category]  |
