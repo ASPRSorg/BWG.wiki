@@ -50,7 +50,7 @@ This page is dedicated to sharing valuable resources related to bathymetric lida
 
 | Title                   | Description                             | Link  | Access           | Category            |
 |-------------------------|-----------------------------------------|-------|------------------|---------------------|
-| Example Web Page        | A comprehensive resource for bathymetric lidar information | [Link](#) | Open Access      | General Information |
+| Ocean Optics Web Book   | A comprehensive resource for ocean optics and related topics. | [Link](https://www.oceanopticsbook.info/) | Open Access      | General Information |
 |                         |                                         |       |                  |                     |
 
 ## Adding New Resources
