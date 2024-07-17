@@ -41,10 +41,11 @@ This page is dedicated to sharing valuable resources related to bathymetric lida
 
 ### GitHub Repositories
 
-| Repository Name         | Owner(s)        | Description                             | Link  | Access           | Category            |
-|-------------------------|-----------------|-----------------------------------------|-------|------------------|---------------------|
-| cBLUE.github.io         | Parrish Lab at OSU, NOAA’s National Geodetic Survey, University of New Hampshire CCOM | A repository for the cBLUE website and related documentation. cBLUE is a software tool for estimating Total Vertical Uncertainty (TVU) and Total Horizontal Uncertainty (THU) in bathymetric lidar surveys. Developed by Oregon State University in collaboration with NOAA and the University of New Hampshire. | [Link](https://github.com/cBLUE-dev-team/cBLUE.github.io) | Open Access      | General Information |
-|                         |                 | License: GNU Lesser General Public License v2.1 or later. Copyright (C) 2019 Oregon State University, University of New Hampshire, NOAA RSD |       |                  |                     |
+| Repository Name         | Owner(s)                            | Description                                                                                | Link                                                            | Access      | Category            |
+|-------------------------|-------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------|-------------|---------------------|
+| cBLUE.github.io         | Parrish Lab at OSU, NOAA, UNH CCOM  | cBLUE is a tool to calculate the total propagated uncertainty of bathymetric lidar data.    | [Link](https://github.com/cBLUE-dev-team/cBLUE.github.io)       | Open Access | General Information |
+|                         |                                     | License: GNU Lesser General Public License v2.1 or later. Copyright (C) 2019 OSU, UNH, NOAA RSD. |                                                                 |             |                     |
+
 
 
 ### Online Web Pages
