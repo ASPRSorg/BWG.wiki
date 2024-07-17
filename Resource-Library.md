@@ -44,8 +44,8 @@ This page is dedicated to sharing valuable resources related to bathymetric lida
 | Repository Name         | Owner(s)                            | Description                                                                                | Link                                                            | Access      | Category            |
 |-------------------------|-------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------|-------------|---------------------|
 | cBLUE.github.io         | Parrish Lab at OSU, NOAA, UNH CCOM  | cBLUE is a tool to calculate the total propagated uncertainty of bathymetric lidar data.    | [Link](https://github.com/cBLUE-dev-team/cBLUE.github.io)       | Open Access | General Information |
-|                         |                                     |                                                                                            |                                                                 |             |                     |
-                                                             |             |                     |
+|                         |                                     |                                                                                            
+
 ### Online Web Pages
 
 | Title                   | Description                             | Link  | Access           | Category            |
