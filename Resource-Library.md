@@ -17,27 +17,15 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 
 ### Papers
 
-- Philpot, W., et al. (2020). **_Modeling of Airborne Bathymetric Lidar Waveforms_**. *Remote Sensing of Environment*.  
-  Focuses on modeling techniques used to interpret bathymetric LiDAR data.
-- Guenther, G. C., et al. (2019). **_High-precision Fusion Bathymetry of Multi-channel Waveform Curvature_**. *IEEE Transactions on Geoscience and Remote Sensing*.  
-  Explores methods for improving accuracy of bathymetric measurements using LiDAR.
-- Stickler, M., et al. (2023). **_Performance Assessment of High-Resolution Airborne Full Waveform LiDAR_**. *MDPI*.  
-  Evaluates algorithms for processing bathymetric LiDAR data in fluvial environments.
-- Philpot, W., et al. (2022). **_A Photon-counting LiDAR Bathymetric Method Based on Adaptive Variable_**. *Remote Sensing*.  
-  Discusses a new method for bathymetric measurements using photon-counting techniques.
-- Guenther, G. C., et al. (2021). **_Automatic Classification and Mapping of the Seabed Using Airborne LiDAR_**. *Journal of Applied Remote Sensing*.  
-  Investigates methods for seabed classification and mapping using LiDAR.
-- Philpot, W., et al. (2020). **_Optical Design of a Deep Water Airborne Bathymetric Lidar_**. *SPIE Proceedings*.  
-  Details the design and performance of deep-water bathymetric LiDAR systems.
-- Guenther, G. C., et al. (2019). **_Understanding LiDAR Bathymetry for Shallow Waters and Coastal Mapping_**. *Journal of Coastal Research*.  
-  Overview of applications and limitations of LiDAR bathymetry for coastal areas.
+- Saylam, K., Brown, R. A., & Hupp, J. R. (2017). **_Assessment of Depth and Turbidity with Airborne Lidar Bathymetry and Multiband Satellite Imagery in Shallow Water Bodies of the Alaskan North Slope_**. *International Journal of Applied Earth Observation and Geoinformation, 58*, 191–200. https://doi.org/10.1016/j.jag.2017.02.012.  
+  This paper evaluates the effectiveness of airborne LiDAR bathymetry and multiband satellite imagery for assessing depth and turbidity in shallow water bodies in the Alaskan North Slope.
 
 ### Conference Proceedings
 
 - Guenther, G. C., Cunningham, A. G., Larocque, P. E., & Reid, D. J. (2000). **_Meeting The Accuracy Challenge In Airborne Lidar Bathymetry_**. *EARSeL Symposium*.  
   Discusses accuracy challenges in airborne lidar bathymetry presented at the EARSeL Symposium.
 
-  ### Standards and Specifications
+### Standards and Specifications
 
 - **IHO Standards for Hydrographic Surveys (Edition 6.1.0, October 2022)**: The International Hydrographic Organization (IHO) sets standards for hydrographic surveys, including those using LiDAR technologies. These standards ensure data accuracy and consistency in marine surveying.
 - **ASPRS Positional Accuracy Standards for Digital Geospatial Data (2024), Edition 2**: The American Society for Photogrammetry and Remote Sensing (ASPRS) provides guidelines for positional accuracy in digital geospatial data, ensuring high-quality standards in LiDAR projects.
