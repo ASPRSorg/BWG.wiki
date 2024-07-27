@@ -34,16 +34,6 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 
 ### Conference Proceedings
 
-- Philpot, W., et al. (2021). **_Advances in Airborne LiDAR Bathymetry for Coastal and Riverine Applications_**. *International Symposium on Remote Sensing of Environment*.  
-  Recent advancements in LiDAR bathymetry presented at the International Symposium on Remote Sensing of Environment.
-- Guenther, G. C., et al. (2020). **_Recent Developments in Bathymetric LiDAR Technology_**. *IEEE International Geoscience and Remote Sensing Symposium (IGARSS)*.  
-  Latest developments in bathymetric LiDAR technology presented at IGARSS.
-- Guenther, G. C., et al. (2019). **_Evaluating Bathymetric LiDAR for Shallow Water Mapping_**. *Coastal Sediments Conference*.  
-  Assessment of bathymetric LiDAR for shallow water mapping presented at the Coastal Sediments Conference.
-- Philpot, W., et al. (2018). **_Application of Bathymetric LiDAR in River Habitat Mapping_**. *American Geophysical Union (AGU) Fall Meeting*.  
-  Use of bathymetric LiDAR in river habitat mapping presented at the AGU Fall Meeting.
-- Guenther, G. C., et al. (2017). **_Enhancements in LiDAR Data Processing for Marine Surveys_**. *International Conference on Coastal Engineering*.  
-  Improvements in LiDAR data processing for marine surveys presented at the International Conference on Coastal Engineering.
 - Guenther, G. C., Cunningham, A. G., Larocque, P. E., & Reid, D. J. (2000). **_Meeting The Accuracy Challenge In Airborne Lidar Bathymetry_**. *EARSeL Symposium*.  
   Discusses accuracy challenges in airborne lidar bathymetry presented at the EARSeL Symposium.
 
