@@ -6,10 +6,6 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 
 ### Books
 
-- Renslow, M. J. (2015). **_Airborne Topographic LiDAR Manual_**. CRC Press.  
-  Comprehensive guide covering various aspects of LiDAR technology, including bathymetric applications.
-- Wang, Y. (Ed.). (2010). **_Remote Sensing of Coastal Environments_**. CRC Press.  
-  Extensive discussions on bathymetric LiDAR and its applications in coastal studies.
 - Janssen, L. L. F., & Heller, J. C. (2008). **_Principles of Remote Sensing_**. ITC.  
   Offers insights into remote sensing technologies, including bathymetric LiDAR.
 - Green, D. R. (Ed.). (2009). **_Coastal and Marine Geospatial Technologies_**. Springer.  
