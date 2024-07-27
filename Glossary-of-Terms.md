@@ -147,13 +147,3 @@ This page provides definitions and explanations for terms commonly used in the c
   <summary>Weight</summary>
   <p>*The total weight of the sensor system, measured in kilograms (kg).*</p>
 </details>
-
----
-
-**Instructions for Updating:**
-
-1. **Add a new term under the appropriate section.**
-2. **Provide a brief definition for each term.**
-3. **Ensure the term and definition are clear and concise.**
-
-**Note:** Feel free to suggest additional terms or corrections.
