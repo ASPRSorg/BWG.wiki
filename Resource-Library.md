@@ -8,8 +8,6 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 
 - Renslow, M. J. (2015). **_Airborne Topographic LiDAR Manual_**. CRC Press.  
   Comprehensive guide covering various aspects of LiDAR technology, including bathymetric applications.
-- Milliman, J. C. (2013). **_Introduction to Marine Geology and Geophysics_**. Springer.  
-  Includes sections on bathymetric LiDAR as part of broader marine geophysical techniques.
 - Wang, Y. (Ed.). (2010). **_Remote Sensing of Coastal Environments_**. CRC Press.  
   Extensive discussions on bathymetric LiDAR and its applications in coastal studies.
 - Janssen, L. L. F., & Heller, J. C. (2008). **_Principles of Remote Sensing_**. ITC.  
@@ -23,12 +21,6 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 
 ### Papers
 
-- Stickler, M., et al. (2023). **_Quantitative Evaluation of Bathymetric LiDAR Sensors and Acquisition Approaches_**. *MDPI*.  
-  Evaluates performance of different bathymetric LiDAR sensors.
-- Klemas, V. (2011). **_Beach Profiling and LIDAR Bathymetry: An Overview with Case Studies_**. *Journal of Coastal Research*.  
-  Reviews the use of LiDAR for beach profiling and bathymetry.
-- Stickler, M., et al. (2021). **_Marine Habitat Mapping Using Bathymetric LiDAR Data: A Case Study from Bonne Bay, Newfoundland_**. *MDPI*.  
-  Application of bathymetric LiDAR for marine habitat mapping using machine learning techniques.
 - Philpot, W., et al. (2020). **_Modeling of Airborne Bathymetric Lidar Waveforms_**. *Remote Sensing of Environment*.  
   Focuses on modeling techniques used to interpret bathymetric LiDAR data.
 - Guenther, G. C., et al. (2019). **_High-precision Fusion Bathymetry of Multi-channel Waveform Curvature_**. *IEEE Transactions on Geoscience and Remote Sensing*.  
@@ -58,6 +50,11 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
   Improvements in LiDAR data processing for marine surveys presented at the International Conference on Coastal Engineering.
 - Guenther, G. C., Cunningham, A. G., Larocque, P. E., & Reid, D. J. (2000). **_Meeting The Accuracy Challenge In Airborne Lidar Bathymetry_**. *EARSeL Symposium*.  
   Discusses accuracy challenges in airborne lidar bathymetry presented at the EARSeL Symposium.
+
+  ### Standards and Specifications
+
+- **IHO Standards for Hydrographic Surveys (Edition 6.1.0, October 2022)**: The International Hydrographic Organization (IHO) sets standards for hydrographic surveys, including those using LiDAR technologies. These standards ensure data accuracy and consistency in marine surveying.
+- **ASPRS Positional Accuracy Standards for Digital Geospatial Data (2024), Edition 2**: The American Society for Photogrammetry and Remote Sensing (ASPRS) provides guidelines for positional accuracy in digital geospatial data, ensuring high-quality standards in LiDAR projects.
 
 ### Projects and Theses
 
