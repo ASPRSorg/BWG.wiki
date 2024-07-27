@@ -21,7 +21,7 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 - Congalton, R. G., & Green, K. (1999). **_Assessing the Accuracy of Remotely Sensed Data: Principles and Practices_**. CRC Press.  
   Principles and practices for assessing the accuracy of remotely sensed data.
 
-### Research Papers
+### Papers
 
 - Stickler, M., et al. (2023). **_Quantitative Evaluation of Bathymetric LiDAR Sensors and Acquisition Approaches_**. *MDPI*.  
   Evaluates performance of different bathymetric LiDAR sensors.
@@ -33,9 +33,6 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
   Focuses on modeling techniques used to interpret bathymetric LiDAR data.
 - Guenther, G. C., et al. (2019). **_High-precision Fusion Bathymetry of Multi-channel Waveform Curvature_**. *IEEE Transactions on Geoscience and Remote Sensing*.  
   Explores methods for improving accuracy of bathymetric measurements using LiDAR.
-
-### White Papers
-
 - Stickler, M., et al. (2023). **_Performance Assessment of High-Resolution Airborne Full Waveform LiDAR_**. *MDPI*.  
   Evaluates algorithms for processing bathymetric LiDAR data in fluvial environments.
 - Philpot, W., et al. (2022). **_A Photon-counting LiDAR Bathymetric Method Based on Adaptive Variable_**. *Remote Sensing*.  
