@@ -11,7 +11,7 @@ This page is dedicated to sharing valuable resources related to bathymetric LiDA
 - Philpot, W., Guenther, G., Lilycrop, J., Wozencraft, J., LaRocque, P., Penley, M., Pfennigbauer, M., Pe'eri, S., Feygels, V., Tingaker, T., Kopilevich, Y., Kim, M., Wang, C., Parrish, C., Johnson, N., Macon, C., White, S., Eisemann, E., Reif, M., & Dunkin, L. (2019). **_BBII Airborne Laser Hydrography_**. doi:10.7298/4sb5-8434.  
 - Congalton, R. G., & Green, K. (1999). **_Assessing the Accuracy of Remotely Sensed Data: Principles and Practices_**. CRC Press.  
 
-### Papers
+### Papers and Reports
 
 - Saylam, K., Brown, R. A., & Hupp, J. R. (2017). **_Assessment of Depth and Turbidity with Airborne Lidar Bathymetry and Multiband Satellite Imagery in Shallow Water Bodies of the Alaskan North Slope_**. *International Journal of Applied Earth Observation and Geoinformation, 58*, 191–200. https://doi.org/10.1016/j.jag.2017.02.012.  
 
