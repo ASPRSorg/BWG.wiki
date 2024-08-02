@@ -58,7 +58,7 @@ For general feedback, questions, and ideas, please contact us through the [ASPRS
 
 For specific inquiries, you can contact the Admins directly:
 
-* [Nicholas Johnson](mailto:Nicholas.D.Johnspn@usace.army.mil)
+* [Nicholas Johnson](mailto:Nicholas.D.Johnson@usace.army.mil)
 * [Xan Fredericks](mailto:afredericks@usgs.gov)
 * [Danial Mariampillai](mailto:danial.mariampillai@dfo-mpo.gc.ca)
 
