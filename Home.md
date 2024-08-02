@@ -50,9 +50,7 @@ Helpful resources from GitHub and others:
 5. [Resizing images](https://gist.github.com/MichaelPolla/a65ac84286ab523603e64549f9850223) in articles
 6. Add other resources you find useful!
 
-# Users
-
-## Admins
+# Admins
 
 For general feedback, questions, and ideas, please contact us through the [ASPRS Bathymetry Working Group](https://community.asprs.org/wg-bathymetry/home).
 
