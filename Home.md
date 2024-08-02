@@ -61,15 +61,3 @@ For specific inquiries, you can contact the Admins directly:
 * [Nicholas Johnson](mailto:Nicholas.D.Johnson@usace.army.mil)
 * [Xan Fredericks](mailto:afredericks@usgs.gov)
 * [Danial Mariampillai](mailto:danial.mariampillai@dfo-mpo.gc.ca)
-
-## Contributors
-
-Please list your name, affiliation, and any specialty topics that serve as your particular field of expertise. Please also note if you are a moderator of a particular page/article/topic.
-
-[NOTE: in development; may be reformatted to a table, etc.]
-* Contributor 1
-* Contributor 2
-* Contributor 3
-* Contributor 4
-* Contributor 5
-* Contributor 6
