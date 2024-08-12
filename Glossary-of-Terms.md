@@ -27,7 +27,7 @@ This page provides definitions and explanations for terms commonly used in the c
 
 <details>
   <summary>Calibration</summary>
-  <p>*The process of adjusting and setting a measurement instrument to ensure its accuracy. Bathymetric lidar systems require regular calibration to maintain precision.*</p>
+  <p>*The process of adjusting and setting a measurement instrument to ensure its accuracy.*</p>
 </details>
 
 <details>
