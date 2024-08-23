@@ -13,7 +13,7 @@ TPU refers to the combined uncertainty from all sources in the measurement proce
 - **Subaerial Component:** Sensor positioning, orientation, and in-air ranging (above water).
 - **Subaqueous Component:** Laser beam refraction at the air-water interface and scattering in the water column (below water).
 
-###![TPU Components Diagram](path/to/your/image.png)
+### Insert- TPU Components Diagram
 
 ### Why is TPU Important?
 
