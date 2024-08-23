@@ -53,7 +53,7 @@ This page provides definitions and explanations for terms commonly used in the c
 </details>
 
 <details>
-  <summary>GPS (Global Positioning System)</summary>
+  <summary>GNSS (Global Navigation Satellite System)</summary>
   <p>*A satellite-based navigation system used to determine precise location data, critical for accurate georeferencing of bathymetric lidar data.*</p>
 </details>
 
@@ -72,6 +72,11 @@ This page provides definitions and explanations for terms commonly used in the c
 <details>
   <summary>Laser Wavelength</summary>
   <p>*The distance between successive peaks of the electromagnetic waves of the laser, typically measured in nanometers (nm). Commonly used wavelengths for bathymetric lidar are in the visible green domain (e.g., 532 nm).*</p>
+</details>
+
+<details>
+  <summary>Monte Carlo Simulation</summary>
+  <p>*A computational algorithm that uses random sampling to obtain numerical results, often used to assess uncertainty.*</p>
 </details>
 
 <details>
@@ -131,6 +136,11 @@ This page provides definitions and explanations for terms commonly used in the c
 <details>
   <summary>Unmanned Aerial Vehicle (UAV)</summary>
   <p>*An aircraft piloted by remote control or onboard computers, often used for aerial lidar surveys.*</p>
+</details>
+
+<details>
+  <summary>VDatum</summary>
+  <p>*A software tool for converting geospatial data among different vertical datums.*</p>
 </details>
 
 <details>
