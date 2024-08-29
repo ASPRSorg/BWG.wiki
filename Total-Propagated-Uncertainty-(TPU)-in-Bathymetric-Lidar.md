@@ -54,7 +54,7 @@ For practical tools, the cBLUE software provides a comprehensive solution for co
 
 For a more detailed understanding, you can watch the full presentation by Chris Parrish on TPU in bathymetric lidar. The video covers in-depth explanations, visualizations, and real-world examples to help you grasp the concepts effectively.
 
-[Watch the Full Presentation on TPU](https://us02web.zoom.us/rec/share/lxRzbhNaywXQcpOpnru6dNROEx_Pr1kutvxR7h-YNAeF_82nRT3EnypxOcU1mxdt.Xqj7wl-XdLjFmJ6C?startTime=1720810338000&pwd=Tpm36StmgWR8LOWNUePMIx3OBOkV1e-H](blockedhttps://us02web.zoom.us/rec/share/lxRzbhNaywXQcpOpnru6dNROEx_Pr1kutvxR7h-YNAeF_82nRT3EnypxOcU1mxdt.Xqj7wl-XdLjFmJ6C?startTime=1720810338000&pwd=Tpm36StmgWR8LOWNUePMIx3OBOkV1e-H)
+[Watch the Full Presentation on TPU](https://us02web.zoom.us/rec/share/lxRzbhNaywXQcpOpnru6dNROEx_Pr1kutvxR7h-YNAeF_82nRT3EnypxOcU1mxdt.Xqj7wl-XdLjFmJ6C?startTime=1720810338000&pwd=Tpm36StmgWR8LOWNUePMIx3OBOkV1e-H]
 
 ## References
 
