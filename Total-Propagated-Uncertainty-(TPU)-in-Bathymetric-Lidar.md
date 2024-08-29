@@ -1,7 +1,5 @@
 **Disclaimer:** This page is under construction, and the information provided has not yet been verified. Please use with caution and consult additional sources for confirmation.
 
-Total Propagated Uncertainty (TPU) is a crucial concept in bathymetric lidar and related geospatial technologies. It represents the combined uncertainty from various sources that contribute to the final positional and depth accuracy of the bathymetric data. Understanding TPU helps ensure high data quality and reliability, which are essential for precise mapping and analysis.
-
 ## Understanding Total Propagated Uncertainty (TPU)
 
 Total Propagated Uncertainty (TPU) is critical in bathymetric lidar and remote sensing, especially in hydrographic surveying and mapping underwater terrains. This summary provides an overview of TPU, its importance, and applications, based on a presentation by Chris Parrish.
@@ -50,13 +48,13 @@ TPU is applied in various domains, including:
 
 For practical tools, the cBLUE software provides a comprehensive solution for computing TPU in bathymetric lidar systems. It supports multiple lidar systems and offers features such as CSV export options, VDatum uncertainties, and a user-friendly interface for one-click processing.
 
-[Link to cBLUE GitHub Repository](https://github.com/yourusername/cblue)
+[Link to cBLUE GitHub Repository](https://https://github.com/cBLUE-dev-team/cBLUE.github.io)
 
 ### Watch the Full Presentation
 
 For a more detailed understanding, you can watch the full presentation by Chris Parrish on TPU in bathymetric lidar. The video covers in-depth explanations, visualizations, and real-world examples to help you grasp the concepts effectively.
 
-[Watch the Full Presentation on TPU](https://link.to.video)
+[Watch the Full Presentation on TPU](https://us02web.zoom.us/rec/share/lxRzbhNaywXQcpOpnru6dNROEx_Pr1kutvxR7h-YNAeF_82nRT3EnypxOcU1mxdt.Xqj7wl-XdLjFmJ6C?startTime=1720810338000&pwd=Tpm36StmgWR8LOWNUePMIx3OBOkV1e-H](blockedhttps://us02web.zoom.us/rec/share/lxRzbhNaywXQcpOpnru6dNROEx_Pr1kutvxR7h-YNAeF_82nRT3EnypxOcU1mxdt.Xqj7wl-XdLjFmJ6C?startTime=1720810338000&pwd=Tpm36StmgWR8LOWNUePMIx3OBOkV1e-H)
 
 ## References
 
