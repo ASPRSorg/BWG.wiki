@@ -48,7 +48,7 @@ TPU is applied in various domains, including:
 
 For practical tools, the cBLUE software provides a comprehensive solution for computing TPU in bathymetric lidar systems. It supports multiple lidar systems and offers features such as CSV export options, VDatum uncertainties, and a user-friendly interface for one-click processing.
 
-[Link to cBLUE GitHub Repository](https://https://github.com/cBLUE-dev-team/cBLUE.github.io)
+[Link to cBLUE GitHub Repository](https://github.com/cBLUE-dev-team/cBLUE.github.io)
 
 ### Watch the Full Presentation
 
